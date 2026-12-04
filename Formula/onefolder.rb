@@ -1,25 +1,25 @@
 class Onefolder < Formula
   desc "Sync local folders to OneDrive and external drives with rclone, from a calm terminal app for macOS, Linux and Windows"
   homepage "https://github.com/boraoku/onefolder"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/boraoku/onefolder/releases/download/v0.5.0/onefolder-aarch64-apple-darwin.tar.xz"
-      sha256 "1fb3ffc472e2e466858f167ff6dc5c6296c092e7c9ae13b43463e08eb8fd4341"
+      url "https://github.com/boraoku/onefolder/releases/download/v0.6.0/onefolder-aarch64-apple-darwin.tar.xz"
+      sha256 "345d83a195ce812045cd017f2961c7c08f8a139cb5184783796fd53fc17d006c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/boraoku/onefolder/releases/download/v0.5.0/onefolder-x86_64-apple-darwin.tar.xz"
-      sha256 "ec7c82ad7a44d16d190b88ff733c72b319a1958c601f270a0c78dc7d7dbbebae"
+      url "https://github.com/boraoku/onefolder/releases/download/v0.6.0/onefolder-x86_64-apple-darwin.tar.xz"
+      sha256 "9c8ba3ff55211892f138e138aad3bcd8b659d2ac251998501531da153bbfe59f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/boraoku/onefolder/releases/download/v0.5.0/onefolder-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "73e25ca2b09379a7eeb344347c7a571c3f7d00a50b10ebb1f34a566b24dd89bd"
+      url "https://github.com/boraoku/onefolder/releases/download/v0.6.0/onefolder-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2d16c16471ea5383625f207eb8464b5ac3c808af1f422735b8385da347ffdd7a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/boraoku/onefolder/releases/download/v0.5.0/onefolder-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "80d207702af00235beb0ff44faec7eb053945d4dfbe3183eb83aaf1e303837bb"
+      url "https://github.com/boraoku/onefolder/releases/download/v0.6.0/onefolder-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4ae5ad3332c998fd0e5ba1f11dcfe98150a62d2c668d2f619f38014c64070b92"
     end
   end
   license "MIT"
